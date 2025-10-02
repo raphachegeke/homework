@@ -1,0 +1,31 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assignment: SQL & Cybersecurity Concepts</title>
+  <style>
+    body{font-family:Arial, sans-serif;background:#f4f6f8;color:#222;margin:0;padding:20px;line-height:1.6}
+    h1{text-align:center;color:#005b8f}
+    h2{color:#005b8f;margin-top:20px}
+    code, pre{background:#eee;padding:6px;border-radius:4px;display:block;overflow-x:auto}
+    ul{margin:8px 0 8px 20px}
+  </style>
+</head>
+<body>
+  <h1>Assignment: SQL & Cybersecurity Concepts</h1>  <h2>1. SQL Data Types and How to Create Them</h2>
+  <p>In SQL, data types define the kind of data a column can hold. Examples include <b>INT</b> for whole numbers, <b>DECIMAL</b> for precise decimals, <b>VARCHAR(n)</b> for text with variable length, <b>DATE</b> for dates, and <b>BOOLEAN</b> for true/false values. I can create them when defining a table.</p>
+  <pre><code>CREATE TABLE Students (
+  StudentID INT PRIMARY KEY,
+  Name VARCHAR(50),
+  Age INT,
+  Grade DECIMAL(3,1),
+  EnrollmentDate DATE
+);
+</code></pre>  <h2>2. Types of Cyberattacks</h2>
+  <p>There are different kinds of cyberattacks. A <b>Man-in-the-Middle attack</b> happens when an attacker secretly intercepts communication. <b>Phishing</b> tricks users into giving personal information. <b>SQL Injection</b> inserts malicious queries into a database. <b>Denial of Service</b> floods a system to make it unavailable, and <b>Malware</b> is harmful software that damages or steals data.</p>  <h2>3. Encryption, Decryption and Hashing</h2>
+  <p><b>Encryption</b> is the process of converting plain text into unreadable text (ciphertext) using a key. <b>Decryption</b> is turning ciphertext back into readable text using the right key. <b>Hashing</b> is a one-way process that turns data into a fixed-length string. Unlike encryption, hashing cannot be reversed and is used for password storage and integrity checks.</p>  <h2>4. Data Integrity, Normalization and Consistency</h2>
+  <p><b>Data Integrity</b> means keeping data accurate and reliable. <b>Normalization</b> is the process of organizing data to reduce redundancy, usually by splitting it into related tables. <b>Consistency</b> means that the database stays in a valid state and follows rules, especially during transactions.</p>  <h2>5. CIA Triad: Confidentiality, Integrity, Availability</h2>
+  <p>The CIA triad is a key security model. <b>Confidentiality</b> means only authorized people can access information. <b>Integrity</b> means the information stays accurate and unaltered. <b>Availability</b> ensures that systems and data are available whenever needed. These three principles form the foundation of cybersecurity.</p></body>
+</html>
